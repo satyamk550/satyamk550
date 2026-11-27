@@ -1,4 +1,4 @@
-# 💫 Hello World! I'm Satyam, a Full Stack Developer
+# 💫 Hello World! I'm Satyam
 
 Blockchain Technology Student | Web3 • Software Development • Problem Solving
 
@@ -7,6 +7,8 @@ I am a computer science student specializing in Blockchain Technology with a str
 ## 🌐 Socials:
 
 <a href="https://www.linkedin.com/in/satyamkumar-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/satyamk-dev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://www.instagram.com/satyam9_93/?hl=en"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 ## 💻 Tech Stack:
 
